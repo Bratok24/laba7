@@ -1,0 +1,25 @@
+# ninja log v7
+15	516	8017904753874298	CMakeFiles/tasks_lib.dir/tasks/task1.cpp.obj	f01eace1fcb6decc
+83	535	8017904754559850	ctest_project/CMakeFiles/test_task2_1.dir/test_task2_1.cpp.obj	19bb2442c8c04bec
+109	662	8017904754855595	ctest_project/CMakeFiles/test_task2_3.dir/test_task2_3.cpp.obj	1eaa7b878a8448fb
+92	692	8017904754691317	ctest_project/CMakeFiles/test_task2_2.dir/test_task2_2.cpp.obj	5f284fdca58b62ec
+24	946	8017904753958065	CMakeFiles/tasks_lib.dir/tasks/task2.cpp.obj	9107881338140c74
+41	2995	8017904754155721	CMakeFiles/tasks_lib.dir/tasks/tasks_gtest.cpp.obj	c08139a56041c989
+62	3358	8017904754369836	_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj	b312ca398a65314
+127	4000	8017904755034597	_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj	563daae81acfbeaa
+118	6060	8017904754953947	gtest_project/CMakeFiles/gtest_run.dir/tests.cpp.obj	e4c049c0058f5bb7
+51	6444	8017904754289049	_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj	3bc2f1c0c205cb
+7	13385	8017904753812559	_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj	88fdc43d5199c9a
+67	295	8017905989831857	libtasks_lib.a	f70a44e4c0b30a1
+48	558	8017905989597814	lib/libgtestd.a	58e03430d5a41b49
+325	570	8017905992390802	ctest_project/test_task2_3.exe	71401d5adce8cb6
+309	571	8017905992264532	ctest_project/test_task2_2.exe	930a4192aee388e0
+296	572	8017905992127011	ctest_project/test_task2_1.exe	c9dda11de8326ce1
+57	255	8017908311249157	lib/libgtest_maind.a	b82502243e30ec1e
+40	339	8017908311079730	lib/libgmockd.a	e43ab4173b011aa2
+339	524	8017908314058112	lib/libgmock_maind.a	beef49de37259752
+12	611	8017908954740172	assert_project/CMakeFiles/assert_tests.dir/main.cpp.obj	9310ab333188a80d
+612	792	8017908960811765	assert_project/assert_tests.exe	6e0bbb484ebde6be
+256	1774	8017908328186975	gtest_project/gtest_run.exe	6ab090f687c5e6f9
+256	1774	8017908328186975	gtest_project/gtest_run[1]_tests.cmake	6ab090f687c5e6f9
+256	1774	8017908328186975	C:/Users/Anton/source/vscode/laba7/build/gtest_project/gtest_run[1]_tests.cmake	6ab090f687c5e6f9

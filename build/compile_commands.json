@@ -1,0 +1,74 @@
+[
+{
+  "directory": "C:/Users/Anton/source/vscode/laba7/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -IC:/Users/Anton/source/vscode/laba7/tasks -g -std=gnu++17 -Wall -Wextra -pedantic -Werror -g -o CMakeFiles\\tasks_lib.dir\\tasks\\task1.cpp.obj -c C:\\Users\\Anton\\source\\vscode\\laba7\\tasks\\task1.cpp",
+  "file": "C:/Users/Anton/source/vscode/laba7/tasks/task1.cpp",
+  "output": "C:/Users/Anton/source/vscode/laba7/build/CMakeFiles/tasks_lib.dir/tasks/task1.cpp.obj"
+},
+{
+  "directory": "C:/Users/Anton/source/vscode/laba7/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -IC:/Users/Anton/source/vscode/laba7/tasks -g -std=gnu++17 -Wall -Wextra -pedantic -Werror -g -o CMakeFiles\\tasks_lib.dir\\tasks\\task2.cpp.obj -c C:\\Users\\Anton\\source\\vscode\\laba7\\tasks\\task2.cpp",
+  "file": "C:/Users/Anton/source/vscode/laba7/tasks/task2.cpp",
+  "output": "C:/Users/Anton/source/vscode/laba7/build/CMakeFiles/tasks_lib.dir/tasks/task2.cpp.obj"
+},
+{
+  "directory": "C:/Users/Anton/source/vscode/laba7/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -IC:/Users/Anton/source/vscode/laba7/tasks -g -std=gnu++17 -Wall -Wextra -pedantic -Werror -g -o CMakeFiles\\tasks_lib.dir\\tasks\\tasks_gtest.cpp.obj -c C:\\Users\\Anton\\source\\vscode\\laba7\\tasks\\tasks_gtest.cpp",
+  "file": "C:/Users/Anton/source/vscode/laba7/tasks/tasks_gtest.cpp",
+  "output": "C:/Users/Anton/source/vscode/laba7/build/CMakeFiles/tasks_lib.dir/tasks/tasks_gtest.cpp.obj"
+},
+{
+  "directory": "C:/Users/Anton/source/vscode/laba7/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -IC:/Users/Anton/source/vscode/laba7/tasks -g -std=gnu++17 -Wall -Wextra -pedantic -Werror -g -o assert_project\\CMakeFiles\\assert_tests.dir\\main.cpp.obj -c C:\\Users\\Anton\\source\\vscode\\laba7\\assert_project\\main.cpp",
+  "file": "C:/Users/Anton/source/vscode/laba7/assert_project/main.cpp",
+  "output": "C:/Users/Anton/source/vscode/laba7/build/assert_project/CMakeFiles/assert_tests.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/Anton/source/vscode/laba7/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -IC:/Users/Anton/source/vscode/laba7/tasks -g -std=gnu++17 -Wall -Wextra -pedantic -Werror -g -o ctest_project\\CMakeFiles\\test_task2_1.dir\\test_task2_1.cpp.obj -c C:\\Users\\Anton\\source\\vscode\\laba7\\ctest_project\\test_task2_1.cpp",
+  "file": "C:/Users/Anton/source/vscode/laba7/ctest_project/test_task2_1.cpp",
+  "output": "C:/Users/Anton/source/vscode/laba7/build/ctest_project/CMakeFiles/test_task2_1.dir/test_task2_1.cpp.obj"
+},
+{
+  "directory": "C:/Users/Anton/source/vscode/laba7/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -IC:/Users/Anton/source/vscode/laba7/tasks -g -std=gnu++17 -Wall -Wextra -pedantic -Werror -g -o ctest_project\\CMakeFiles\\test_task2_2.dir\\test_task2_2.cpp.obj -c C:\\Users\\Anton\\source\\vscode\\laba7\\ctest_project\\test_task2_2.cpp",
+  "file": "C:/Users/Anton/source/vscode/laba7/ctest_project/test_task2_2.cpp",
+  "output": "C:/Users/Anton/source/vscode/laba7/build/ctest_project/CMakeFiles/test_task2_2.dir/test_task2_2.cpp.obj"
+},
+{
+  "directory": "C:/Users/Anton/source/vscode/laba7/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -IC:/Users/Anton/source/vscode/laba7/tasks -g -std=gnu++17 -Wall -Wextra -pedantic -Werror -g -o ctest_project\\CMakeFiles\\test_task2_3.dir\\test_task2_3.cpp.obj -c C:\\Users\\Anton\\source\\vscode\\laba7\\ctest_project\\test_task2_3.cpp",
+  "file": "C:/Users/Anton/source/vscode/laba7/ctest_project/test_task2_3.cpp",
+  "output": "C:/Users/Anton/source/vscode/laba7/build/ctest_project/CMakeFiles/test_task2_3.dir/test_task2_3.cpp.obj"
+},
+{
+  "directory": "C:/Users/Anton/source/vscode/laba7/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -IC:/Users/Anton/source/vscode/laba7/tasks -isystem C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googletest/include -isystem C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googletest -g -std=gnu++17 -Wall -Wextra -pedantic -Werror -g -o gtest_project\\CMakeFiles\\gtest_run.dir\\tests.cpp.obj -c C:\\Users\\Anton\\source\\vscode\\laba7\\gtest_project\\tests.cpp",
+  "file": "C:/Users/Anton/source/vscode/laba7/gtest_project/tests.cpp",
+  "output": "C:/Users/Anton/source/vscode/laba7/build/gtest_project/CMakeFiles/gtest_run.dir/tests.cpp.obj"
+},
+{
+  "directory": "C:/Users/Anton/source/vscode/laba7/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -IC:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googlemock/include -IC:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googlemock -isystem C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googletest/include -isystem C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googletest -g -std=c++17 -Wall -Wshadow -Werror -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Wall -Wextra -pedantic -Werror -g -o _deps\\googletest-build\\googlemock\\CMakeFiles\\gmock.dir\\src\\gmock-all.cc.obj -c C:\\Users\\Anton\\source\\vscode\\laba7\\build\\_deps\\googletest-src\\googlemock\\src\\gmock-all.cc",
+  "file": "C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googlemock/src/gmock-all.cc",
+  "output": "C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj"
+},
+{
+  "directory": "C:/Users/Anton/source/vscode/laba7/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -isystem C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googlemock/include -isystem C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googlemock -isystem C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googletest/include -isystem C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googletest -g -std=c++17 -Wall -Wshadow -Werror -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Wall -Wextra -pedantic -Werror -g -o _deps\\googletest-build\\googlemock\\CMakeFiles\\gmock_main.dir\\src\\gmock_main.cc.obj -c C:\\Users\\Anton\\source\\vscode\\laba7\\build\\_deps\\googletest-src\\googlemock\\src\\gmock_main.cc",
+  "file": "C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googlemock/src/gmock_main.cc",
+  "output": "C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj"
+},
+{
+  "directory": "C:/Users/Anton/source/vscode/laba7/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -IC:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googletest/include -IC:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googletest -g -std=c++17 -Wall -Wshadow -Werror -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Wall -Wextra -pedantic -Werror -g -o _deps\\googletest-build\\googletest\\CMakeFiles\\gtest.dir\\src\\gtest-all.cc.obj -c C:\\Users\\Anton\\source\\vscode\\laba7\\build\\_deps\\googletest-src\\googletest\\src\\gtest-all.cc",
+  "file": "C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "output": "C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj"
+},
+{
+  "directory": "C:/Users/Anton/source/vscode/laba7/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\c++.exe -isystem C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googletest/include -isystem C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googletest -g -std=c++17 -Wall -Wshadow -Werror -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -Wall -Wextra -pedantic -Werror -g -o _deps\\googletest-build\\googletest\\CMakeFiles\\gtest_main.dir\\src\\gtest_main.cc.obj -c C:\\Users\\Anton\\source\\vscode\\laba7\\build\\_deps\\googletest-src\\googletest\\src\\gtest_main.cc",
+  "file": "C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "output": "C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj"
+}
+]

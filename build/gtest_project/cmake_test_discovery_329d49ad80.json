@@ -1,0 +1,132 @@
+{
+  "tests": 18,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "Task3_Equation",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "OneSolution",
+          "file": "C:\/Users\/Anton\/source\/vscode\/laba7\/gtest_project\/tests.cpp",
+          "line": 15
+        },
+        {
+          "name": "NoSolutions",
+          "file": "C:\/Users\/Anton\/source\/vscode\/laba7\/gtest_project\/tests.cpp",
+          "line": 19
+        },
+        {
+          "name": "InfiniteSolutions",
+          "file": "C:\/Users\/Anton\/source\/vscode\/laba7\/gtest_project\/tests.cpp",
+          "line": 23
+        }
+      ]
+    },
+    {
+      "name": "Task4_TimeDiff",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "MidnightTransition",
+          "file": "C:\/Users\/Anton\/source\/vscode\/laba7\/gtest_project\/tests.cpp",
+          "line": 29
+        },
+        {
+          "name": "IdenticalTimes",
+          "file": "C:\/Users\/Anton\/source\/vscode\/laba7\/gtest_project\/tests.cpp",
+          "line": 34
+        },
+        {
+          "name": "NormalDayTimes",
+          "file": "C:\/Users\/Anton\/source\/vscode\/laba7\/gtest_project\/tests.cpp",
+          "line": 39
+        }
+      ]
+    },
+    {
+      "name": "Task5_Reachability",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "TargetReachable",
+          "file": "C:\/Users\/Anton\/source\/vscode\/laba7\/gtest_project\/tests.cpp",
+          "line": 46
+        },
+        {
+          "name": "StartingPoint",
+          "file": "C:\/Users\/Anton\/source\/vscode\/laba7\/gtest_project\/tests.cpp",
+          "line": 49
+        },
+        {
+          "name": "TargetUnreachable",
+          "file": "C:\/Users\/Anton\/source\/vscode\/laba7\/gtest_project\/tests.cpp",
+          "line": 52
+        }
+      ]
+    },
+    {
+      "name": "Task6_Calculator",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "ComplexExpression",
+          "file": "C:\/Users\/Anton\/source\/vscode\/laba7\/gtest_project\/tests.cpp",
+          "line": 58
+        },
+        {
+          "name": "UnaryMinus",
+          "file": "C:\/Users\/Anton\/source\/vscode\/laba7\/gtest_project\/tests.cpp",
+          "line": 62
+        },
+        {
+          "name": "SimpleAddition",
+          "file": "C:\/Users\/Anton\/source\/vscode\/laba7\/gtest_project\/tests.cpp",
+          "line": 66
+        }
+      ]
+    },
+    {
+      "name": "Task7_BinaryOnes",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "LimitFive",
+          "file": "C:\/Users\/Anton\/source\/vscode\/laba7\/gtest_project\/tests.cpp",
+          "line": 72
+        },
+        {
+          "name": "LimitOne",
+          "file": "C:\/Users\/Anton\/source\/vscode\/laba7\/gtest_project\/tests.cpp",
+          "line": 76
+        },
+        {
+          "name": "LimitTen",
+          "file": "C:\/Users\/Anton\/source\/vscode\/laba7\/gtest_project\/tests.cpp",
+          "line": 80
+        }
+      ]
+    },
+    {
+      "name": "Task8_Fence",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "RandomPointsLayout",
+          "file": "C:\/Users\/Anton\/source\/vscode\/laba7\/gtest_project\/tests.cpp",
+          "line": 86
+        },
+        {
+          "name": "PerfectSquareLayout",
+          "file": "C:\/Users\/Anton\/source\/vscode\/laba7\/gtest_project\/tests.cpp",
+          "line": 117
+        },
+        {
+          "name": "TriangleLayout",
+          "file": "C:\/Users\/Anton\/source\/vscode\/laba7\/gtest_project\/tests.cpp",
+          "line": 132
+        }
+      ]
+    }
+  ]
+}

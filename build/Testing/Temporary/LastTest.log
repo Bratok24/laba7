@@ -1,0 +1,543 @@
+Start testing: May 30 13:54 Новосибирское стандартное время
+----------------------------------------------------------
+1/21 Testing: test_task2_1
+1/21 Test: test_task2_1
+Command: "C:/Users/Anton/source/vscode/laba7/build/ctest_project/test_task2_1.exe"
+Directory: C:/Users/Anton/source/vscode/laba7/build/ctest_project
+"test_task2_1" start time: May 30 13:54 Новосибирское стандартное время
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"test_task2_1" end time: May 30 13:54 Новосибирское стандартное время
+"test_task2_1" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/21 Testing: test_task2_2
+2/21 Test: test_task2_2
+Command: "C:/Users/Anton/source/vscode/laba7/build/ctest_project/test_task2_2.exe"
+Directory: C:/Users/Anton/source/vscode/laba7/build/ctest_project
+"test_task2_2" start time: May 30 13:54 Новосибирское стандартное время
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"test_task2_2" end time: May 30 13:54 Новосибирское стандартное время
+"test_task2_2" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/21 Testing: test_task2_3
+3/21 Test: test_task2_3
+Command: "C:/Users/Anton/source/vscode/laba7/build/ctest_project/test_task2_3.exe"
+Directory: C:/Users/Anton/source/vscode/laba7/build/ctest_project
+"test_task2_3" start time: May 30 13:54 Новосибирское стандартное время
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"test_task2_3" end time: May 30 13:54 Новосибирское стандартное время
+"test_task2_3" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/21 Testing: Task3_Equation.OneSolution
+4/21 Test: Task3_Equation.OneSolution
+Command: "C:/Users/Anton/source/vscode/laba7/build/gtest_project/gtest_run.exe" "--gtest_filter=Task3_Equation.OneSolution" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Anton/source/vscode/laba7/build/gtest_project
+"Task3_Equation.OneSolution" start time: May 30 13:54 Новосибирское стандартное время
+Output:
+----------------------------------------------------------
+Running main() from C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Task3_Equation.OneSolution
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Task3_Equation
+[ RUN      ] Task3_Equation.OneSolution
+[       OK ] Task3_Equation.OneSolution (0 ms)
+[----------] 1 test from Task3_Equation (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"Task3_Equation.OneSolution" end time: May 30 13:54 Новосибирское стандартное время
+"Task3_Equation.OneSolution" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/21 Testing: Task3_Equation.NoSolutions
+5/21 Test: Task3_Equation.NoSolutions
+Command: "C:/Users/Anton/source/vscode/laba7/build/gtest_project/gtest_run.exe" "--gtest_filter=Task3_Equation.NoSolutions" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Anton/source/vscode/laba7/build/gtest_project
+"Task3_Equation.NoSolutions" start time: May 30 13:54 Новосибирское стандартное время
+Output:
+----------------------------------------------------------
+Running main() from C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Task3_Equation.NoSolutions
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Task3_Equation
+[ RUN      ] Task3_Equation.NoSolutions
+[       OK ] Task3_Equation.NoSolutions (0 ms)
+[----------] 1 test from Task3_Equation (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"Task3_Equation.NoSolutions" end time: May 30 13:54 Новосибирское стандартное время
+"Task3_Equation.NoSolutions" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/21 Testing: Task3_Equation.InfiniteSolutions
+6/21 Test: Task3_Equation.InfiniteSolutions
+Command: "C:/Users/Anton/source/vscode/laba7/build/gtest_project/gtest_run.exe" "--gtest_filter=Task3_Equation.InfiniteSolutions" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Anton/source/vscode/laba7/build/gtest_project
+"Task3_Equation.InfiniteSolutions" start time: May 30 13:54 Новосибирское стандартное время
+Output:
+----------------------------------------------------------
+Running main() from C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Task3_Equation.InfiniteSolutions
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Task3_Equation
+[ RUN      ] Task3_Equation.InfiniteSolutions
+[       OK ] Task3_Equation.InfiniteSolutions (0 ms)
+[----------] 1 test from Task3_Equation (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"Task3_Equation.InfiniteSolutions" end time: May 30 13:54 Новосибирское стандартное время
+"Task3_Equation.InfiniteSolutions" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/21 Testing: Task4_TimeDiff.MidnightTransition
+7/21 Test: Task4_TimeDiff.MidnightTransition
+Command: "C:/Users/Anton/source/vscode/laba7/build/gtest_project/gtest_run.exe" "--gtest_filter=Task4_TimeDiff.MidnightTransition" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Anton/source/vscode/laba7/build/gtest_project
+"Task4_TimeDiff.MidnightTransition" start time: May 30 13:54 Новосибирское стандартное время
+Output:
+----------------------------------------------------------
+Running main() from C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Task4_TimeDiff.MidnightTransition
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Task4_TimeDiff
+[ RUN      ] Task4_TimeDiff.MidnightTransition
+[       OK ] Task4_TimeDiff.MidnightTransition (0 ms)
+[----------] 1 test from Task4_TimeDiff (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"Task4_TimeDiff.MidnightTransition" end time: May 30 13:54 Новосибирское стандартное время
+"Task4_TimeDiff.MidnightTransition" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/21 Testing: Task4_TimeDiff.IdenticalTimes
+8/21 Test: Task4_TimeDiff.IdenticalTimes
+Command: "C:/Users/Anton/source/vscode/laba7/build/gtest_project/gtest_run.exe" "--gtest_filter=Task4_TimeDiff.IdenticalTimes" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Anton/source/vscode/laba7/build/gtest_project
+"Task4_TimeDiff.IdenticalTimes" start time: May 30 13:54 Новосибирское стандартное время
+Output:
+----------------------------------------------------------
+Running main() from C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Task4_TimeDiff.IdenticalTimes
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Task4_TimeDiff
+[ RUN      ] Task4_TimeDiff.IdenticalTimes
+[       OK ] Task4_TimeDiff.IdenticalTimes (0 ms)
+[----------] 1 test from Task4_TimeDiff (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"Task4_TimeDiff.IdenticalTimes" end time: May 30 13:54 Новосибирское стандартное время
+"Task4_TimeDiff.IdenticalTimes" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/21 Testing: Task4_TimeDiff.NormalDayTimes
+9/21 Test: Task4_TimeDiff.NormalDayTimes
+Command: "C:/Users/Anton/source/vscode/laba7/build/gtest_project/gtest_run.exe" "--gtest_filter=Task4_TimeDiff.NormalDayTimes" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Anton/source/vscode/laba7/build/gtest_project
+"Task4_TimeDiff.NormalDayTimes" start time: May 30 13:54 Новосибирское стандартное время
+Output:
+----------------------------------------------------------
+Running main() from C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Task4_TimeDiff.NormalDayTimes
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Task4_TimeDiff
+[ RUN      ] Task4_TimeDiff.NormalDayTimes
+[       OK ] Task4_TimeDiff.NormalDayTimes (0 ms)
+[----------] 1 test from Task4_TimeDiff (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"Task4_TimeDiff.NormalDayTimes" end time: May 30 13:54 Новосибирское стандартное время
+"Task4_TimeDiff.NormalDayTimes" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/21 Testing: Task5_Reachability.TargetReachable
+10/21 Test: Task5_Reachability.TargetReachable
+Command: "C:/Users/Anton/source/vscode/laba7/build/gtest_project/gtest_run.exe" "--gtest_filter=Task5_Reachability.TargetReachable" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Anton/source/vscode/laba7/build/gtest_project
+"Task5_Reachability.TargetReachable" start time: May 30 13:54 Новосибирское стандартное время
+Output:
+----------------------------------------------------------
+Running main() from C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Task5_Reachability.TargetReachable
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Task5_Reachability
+[ RUN      ] Task5_Reachability.TargetReachable
+[       OK ] Task5_Reachability.TargetReachable (0 ms)
+[----------] 1 test from Task5_Reachability (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Task5_Reachability.TargetReachable" end time: May 30 13:54 Новосибирское стандартное время
+"Task5_Reachability.TargetReachable" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/21 Testing: Task5_Reachability.StartingPoint
+11/21 Test: Task5_Reachability.StartingPoint
+Command: "C:/Users/Anton/source/vscode/laba7/build/gtest_project/gtest_run.exe" "--gtest_filter=Task5_Reachability.StartingPoint" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Anton/source/vscode/laba7/build/gtest_project
+"Task5_Reachability.StartingPoint" start time: May 30 13:54 Новосибирское стандартное время
+Output:
+----------------------------------------------------------
+Running main() from C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Task5_Reachability.StartingPoint
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Task5_Reachability
+[ RUN      ] Task5_Reachability.StartingPoint
+[       OK ] Task5_Reachability.StartingPoint (0 ms)
+[----------] 1 test from Task5_Reachability (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Task5_Reachability.StartingPoint" end time: May 30 13:54 Новосибирское стандартное время
+"Task5_Reachability.StartingPoint" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/21 Testing: Task5_Reachability.TargetUnreachable
+12/21 Test: Task5_Reachability.TargetUnreachable
+Command: "C:/Users/Anton/source/vscode/laba7/build/gtest_project/gtest_run.exe" "--gtest_filter=Task5_Reachability.TargetUnreachable" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Anton/source/vscode/laba7/build/gtest_project
+"Task5_Reachability.TargetUnreachable" start time: May 30 13:54 Новосибирское стандартное время
+Output:
+----------------------------------------------------------
+Running main() from C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Task5_Reachability.TargetUnreachable
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Task5_Reachability
+[ RUN      ] Task5_Reachability.TargetUnreachable
+[       OK ] Task5_Reachability.TargetUnreachable (0 ms)
+[----------] 1 test from Task5_Reachability (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Task5_Reachability.TargetUnreachable" end time: May 30 13:54 Новосибирское стандартное время
+"Task5_Reachability.TargetUnreachable" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/21 Testing: Task6_Calculator.ComplexExpression
+13/21 Test: Task6_Calculator.ComplexExpression
+Command: "C:/Users/Anton/source/vscode/laba7/build/gtest_project/gtest_run.exe" "--gtest_filter=Task6_Calculator.ComplexExpression" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Anton/source/vscode/laba7/build/gtest_project
+"Task6_Calculator.ComplexExpression" start time: May 30 13:54 Новосибирское стандартное время
+Output:
+----------------------------------------------------------
+Running main() from C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Task6_Calculator.ComplexExpression
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Task6_Calculator
+[ RUN      ] Task6_Calculator.ComplexExpression
+[       OK ] Task6_Calculator.ComplexExpression (0 ms)
+[----------] 1 test from Task6_Calculator (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Task6_Calculator.ComplexExpression" end time: May 30 13:54 Новосибирское стандартное время
+"Task6_Calculator.ComplexExpression" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/21 Testing: Task6_Calculator.UnaryMinus
+14/21 Test: Task6_Calculator.UnaryMinus
+Command: "C:/Users/Anton/source/vscode/laba7/build/gtest_project/gtest_run.exe" "--gtest_filter=Task6_Calculator.UnaryMinus" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Anton/source/vscode/laba7/build/gtest_project
+"Task6_Calculator.UnaryMinus" start time: May 30 13:54 Новосибирское стандартное время
+Output:
+----------------------------------------------------------
+Running main() from C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Task6_Calculator.UnaryMinus
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Task6_Calculator
+[ RUN      ] Task6_Calculator.UnaryMinus
+[       OK ] Task6_Calculator.UnaryMinus (0 ms)
+[----------] 1 test from Task6_Calculator (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Task6_Calculator.UnaryMinus" end time: May 30 13:54 Новосибирское стандартное время
+"Task6_Calculator.UnaryMinus" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/21 Testing: Task6_Calculator.SimpleAddition
+15/21 Test: Task6_Calculator.SimpleAddition
+Command: "C:/Users/Anton/source/vscode/laba7/build/gtest_project/gtest_run.exe" "--gtest_filter=Task6_Calculator.SimpleAddition" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Anton/source/vscode/laba7/build/gtest_project
+"Task6_Calculator.SimpleAddition" start time: May 30 13:54 Новосибирское стандартное время
+Output:
+----------------------------------------------------------
+Running main() from C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Task6_Calculator.SimpleAddition
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Task6_Calculator
+[ RUN      ] Task6_Calculator.SimpleAddition
+[       OK ] Task6_Calculator.SimpleAddition (0 ms)
+[----------] 1 test from Task6_Calculator (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Task6_Calculator.SimpleAddition" end time: May 30 13:54 Новосибирское стандартное время
+"Task6_Calculator.SimpleAddition" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/21 Testing: Task7_BinaryOnes.LimitFive
+16/21 Test: Task7_BinaryOnes.LimitFive
+Command: "C:/Users/Anton/source/vscode/laba7/build/gtest_project/gtest_run.exe" "--gtest_filter=Task7_BinaryOnes.LimitFive" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Anton/source/vscode/laba7/build/gtest_project
+"Task7_BinaryOnes.LimitFive" start time: May 30 13:54 Новосибирское стандартное время
+Output:
+----------------------------------------------------------
+Running main() from C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Task7_BinaryOnes.LimitFive
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Task7_BinaryOnes
+[ RUN      ] Task7_BinaryOnes.LimitFive
+[       OK ] Task7_BinaryOnes.LimitFive (0 ms)
+[----------] 1 test from Task7_BinaryOnes (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Task7_BinaryOnes.LimitFive" end time: May 30 13:54 Новосибирское стандартное время
+"Task7_BinaryOnes.LimitFive" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/21 Testing: Task7_BinaryOnes.LimitOne
+17/21 Test: Task7_BinaryOnes.LimitOne
+Command: "C:/Users/Anton/source/vscode/laba7/build/gtest_project/gtest_run.exe" "--gtest_filter=Task7_BinaryOnes.LimitOne" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Anton/source/vscode/laba7/build/gtest_project
+"Task7_BinaryOnes.LimitOne" start time: May 30 13:54 Новосибирское стандартное время
+Output:
+----------------------------------------------------------
+Running main() from C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Task7_BinaryOnes.LimitOne
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Task7_BinaryOnes
+[ RUN      ] Task7_BinaryOnes.LimitOne
+[       OK ] Task7_BinaryOnes.LimitOne (0 ms)
+[----------] 1 test from Task7_BinaryOnes (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"Task7_BinaryOnes.LimitOne" end time: May 30 13:54 Новосибирское стандартное время
+"Task7_BinaryOnes.LimitOne" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/21 Testing: Task7_BinaryOnes.LimitTen
+18/21 Test: Task7_BinaryOnes.LimitTen
+Command: "C:/Users/Anton/source/vscode/laba7/build/gtest_project/gtest_run.exe" "--gtest_filter=Task7_BinaryOnes.LimitTen" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Anton/source/vscode/laba7/build/gtest_project
+"Task7_BinaryOnes.LimitTen" start time: May 30 13:54 Новосибирское стандартное время
+Output:
+----------------------------------------------------------
+Running main() from C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Task7_BinaryOnes.LimitTen
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Task7_BinaryOnes
+[ RUN      ] Task7_BinaryOnes.LimitTen
+[       OK ] Task7_BinaryOnes.LimitTen (0 ms)
+[----------] 1 test from Task7_BinaryOnes (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Task7_BinaryOnes.LimitTen" end time: May 30 13:54 Новосибирское стандартное время
+"Task7_BinaryOnes.LimitTen" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/21 Testing: Task8_Fence.RandomPointsLayout
+19/21 Test: Task8_Fence.RandomPointsLayout
+Command: "C:/Users/Anton/source/vscode/laba7/build/gtest_project/gtest_run.exe" "--gtest_filter=Task8_Fence.RandomPointsLayout" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Anton/source/vscode/laba7/build/gtest_project
+"Task8_Fence.RandomPointsLayout" start time: May 30 13:54 Новосибирское стандартное время
+Output:
+----------------------------------------------------------
+Running main() from C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Task8_Fence.RandomPointsLayout
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Task8_Fence
+[ RUN      ] Task8_Fence.RandomPointsLayout
+
+
+[ OUTPUT - РўРµСЃС‚ 1 ] РљСѓСЃС‚С‹ РїРѕРјРёРґРѕСЂРѕРІ РЅР° РїРµСЂРёРјРµС‚СЂРµ Р·Р°Р±РѕСЂР°:
+  -> РљСѓСЃС‚ #1: (1, 1)
+  -> РљСѓСЃС‚ #2: (2, 0)
+  -> РљСѓСЃС‚ #3: (4, 2)
+  -> РљСѓСЃС‚ #4: (2, 4)
+
+
+[       OK ] Task8_Fence.RandomPointsLayout (1 ms)
+[----------] 1 test from Task8_Fence (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"Task8_Fence.RandomPointsLayout" end time: May 30 13:54 Новосибирское стандартное время
+"Task8_Fence.RandomPointsLayout" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/21 Testing: Task8_Fence.PerfectSquareLayout
+20/21 Test: Task8_Fence.PerfectSquareLayout
+Command: "C:/Users/Anton/source/vscode/laba7/build/gtest_project/gtest_run.exe" "--gtest_filter=Task8_Fence.PerfectSquareLayout" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Anton/source/vscode/laba7/build/gtest_project
+"Task8_Fence.PerfectSquareLayout" start time: May 30 13:54 Новосибирское стандартное время
+Output:
+----------------------------------------------------------
+Running main() from C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Task8_Fence.PerfectSquareLayout
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Task8_Fence
+[ RUN      ] Task8_Fence.PerfectSquareLayout
+[       OK ] Task8_Fence.PerfectSquareLayout (0 ms)
+[----------] 1 test from Task8_Fence (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Task8_Fence.PerfectSquareLayout" end time: May 30 13:54 Новосибирское стандартное время
+"Task8_Fence.PerfectSquareLayout" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/21 Testing: Task8_Fence.TriangleLayout
+21/21 Test: Task8_Fence.TriangleLayout
+Command: "C:/Users/Anton/source/vscode/laba7/build/gtest_project/gtest_run.exe" "--gtest_filter=Task8_Fence.TriangleLayout" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Anton/source/vscode/laba7/build/gtest_project
+"Task8_Fence.TriangleLayout" start time: May 30 13:54 Новосибирское стандартное время
+Output:
+----------------------------------------------------------
+Running main() from C:/Users/Anton/source/vscode/laba7/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Task8_Fence.TriangleLayout
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Task8_Fence
+[ RUN      ] Task8_Fence.TriangleLayout
+[       OK ] Task8_Fence.TriangleLayout (0 ms)
+[----------] 1 test from Task8_Fence (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"Task8_Fence.TriangleLayout" end time: May 30 13:54 Новосибирское стандартное время
+"Task8_Fence.TriangleLayout" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: May 30 13:54 Новосибирское стандартное время

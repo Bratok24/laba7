@@ -1,0 +1,5 @@
+if(EXISTS "C:/Users/Anton/source/vscode/laba7/build/gtest_project/gtest_run[1]_tests.cmake")
+  include("C:/Users/Anton/source/vscode/laba7/build/gtest_project/gtest_run[1]_tests.cmake")
+else()
+  add_test(gtest_run_NOT_BUILT gtest_run_NOT_BUILT)
+endif()

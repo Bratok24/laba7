@@ -1,0 +1,22 @@
+test_task2_1 2 0.0114517
+test_task2_2 2 0.00941405
+test_task2_3 2 0.00701225
+Task3_Equation.OneSolution 2 0.0105711
+Task3_Equation.NoSolutions 2 0.0098643
+Task3_Equation.InfiniteSolutions 2 0.0078523
+Task4_TimeDiff.MidnightTransition 2 0.00908225
+Task4_TimeDiff.IdenticalTimes 2 0.00870345
+Task4_TimeDiff.NormalDayTimes 2 0.008569
+Task5_Reachability.TargetReachable 2 0.00669005
+Task5_Reachability.StartingPoint 2 0.0061963
+Task5_Reachability.TargetUnreachable 2 0.00713905
+Task6_Calculator.ComplexExpression 2 0.00634895
+Task6_Calculator.UnaryMinus 2 0.0055284
+Task6_Calculator.SimpleAddition 2 0.0065604
+Task7_BinaryOnes.LimitFive 2 0.00664265
+Task7_BinaryOnes.LimitOne 2 0.0082333
+Task7_BinaryOnes.LimitTen 2 0.00729875
+Task8_Fence.RandomPointsLayout 2 0.0138529
+Task8_Fence.PerfectSquareLayout 2 0.007298
+Task8_Fence.TriangleLayout 2 0.0060774
+---
